@@ -11,9 +11,9 @@ choices:
   provider: {values: [anthropic, gemini, openai, sakura, xai], ignore_case: true}
 runs:
   using: binary
-  url: https://github.com/mozership/probe-agent/releases/download/v0.15.0/probe-agent_{os}_{arch}
+  url: https://github.com/mozership/probe-agent/releases/download/v0.15.1/probe-agent_{os}_{arch}
   checksums:
-    darwin_amd64: "e65992161be5f642be296f56007686904388a76fece6a3f68f5156ce3d476a59"
-    darwin_arm64: "c772b5ae0471e5428d8952eb17719d4e9a247a49c9bf756fe0eb883d71044cab"
-    linux_amd64: "f33e80c89d8967f74858e0e1653d28f42010f06f22ca4705614e9ae543ee5b41"
-    linux_arm64: "53232970b070b924cf10f141dbcd3855c2956978742642ff40b28ffd20f60252"
+    darwin_amd64: "5a6c3e32f5ce464fb46ab2c0cd49193bc7f378810092b28d9763a16a0008eae1"
+    darwin_arm64: "096e49c1d73811e3d4c8020d4c78b86dbc1860dcd3ba5d8dac05dccaaa77a6c0"
+    linux_amd64: "0be7ed067e617ae723d90be94fb3253e1f2f7de3b74054a8ecbd693ea5f96360"
+    linux_arm64: "ea3ba5621eac630b94e44409a7cd42352fbf579f3b1ea17f26dc9c3d9c63298f"
