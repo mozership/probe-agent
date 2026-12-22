@@ -568,8 +568,10 @@ A scenario test that passes the same way every run need not ask the model how to
       task: Sign up with {secret:EMAIL} and the password {secret:PASSWORD}.
       expect: The dashboard greets the new user.
       cache: .probe-agent/signup.json
-      cache_mode: "{{CACHE_MODE ?? 'auto'}}"
+      cache_mode: "{{vars.cache_mode}}"
 ```
+
+`cache_mode` here is a var of the workflow, so that CI can give another: `cache_mode: "{{CACHE_MODE ?? 'auto'}}"` under [`vars`](https://probe.linyo.ws/reference/yaml-configuration#vars) reads it from the environment, which a step cannot read itself.
 
 A replay of a browser:
 
