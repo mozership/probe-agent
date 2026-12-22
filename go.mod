@@ -1,6 +1,6 @@
 module github.com/mozership/probe-agent
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/anthropics/anthropic-sdk-go v1.84.0
@@ -8,7 +8,7 @@ require (
 	github.com/hashicorp/go-hclog v1.6.3
 	github.com/mozership/probe v1.40.0
 	github.com/mozership/probe-browser v0.11.3
-	golang.org/x/net v0.62.0
+	golang.org/x/net v0.64.0
 )
 
 require (
@@ -43,9 +43,9 @@ require (
 	go.opentelemetry.io/otel/log v1.47.0 // indirect
 	go.opentelemetry.io/otel/metric v1.47.0 // indirect
 	go.opentelemetry.io/otel/trace v1.47.0 // indirect
-	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
-	golang.org/x/text v0.43.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260819154853-08b0e4226688 // indirect
 	google.golang.org/grpc v1.84.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
